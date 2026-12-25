@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Student Registration Form
+  </title>
+ </head>
+ <body>
+  <header>
+   <h1>
+    Student Register Form
+   </h1>
+  </header>
+  <hr/>
+  <main>
+   <form>
+    <h4>
+     Name
+    </h4>
+    <input name="Student name" placeholder="Enter your name" required="" type="text"/>
+    <h4>
+     Email
+    </h4>
+    <input name="Email" placeholder="Enter your email" required="" type="email"/>
+    <h4>
+     Password
+    </h4>
+    <input name="password" placeholder="Enter password" required="" type="password"/>
+    <!-- <h4>Date of Birth</h4>
+            <input type="date" name="dob" required> -->
+    <br/>
+    <br/>
+    <label for="dob">
+     Date of Birth:
+    </label>
+    <input id="dob" max="2026-12-17" name="dob" type="date"/>
+    <br/>
+    <h4>
+     Address
+    </h4>
+    <textarea name="address" placeholder="Enter your address" required=""></textarea>
+    <br/>
+    <h4>
+     Gender
+    </h4>
+    <label>
+     <input name="gender" required="" type="radio" value="male"/>
+     Male
+    </label>
+    <label>
+     <input name="gender" type="radio" value="female"/>
+     Female
+    </label>
+    <h4>
+     Course
+    </h4>
+    <select name="Course" required="">
+     <option value="">
+      Select your course
+     </option>
+     <option value="CSE">
+      CSE
+     </option>
+     <option value="ECE">
+      ECE
+     </option>
+     <option value="EEE">
+      EEE
+     </option>
+    </select>
+    <br/>
+    <br/>
+    <label>
+     <input name="terms" required="" type="checkbox" value="Agreed"/>
+     I Agreed to the terms and conditions
+    </label>
+    <br/>
+    <br/>
+    <button type="submit">
+     Register
+    </button>
+   </form>
+  </main>
+ </body>
+</html>
